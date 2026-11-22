@@ -5,30 +5,30 @@
 class Solution:
     def minCost(self, costs: List[List[int]]) -> int:
     # Method 1 - Recursion - TLE
-
+    
     #     if len(costs)==0:
     #         return 0
-        
-    #     colorR=self.helper(costs,0,0,0)
-    #     colorG=self.helper(costs,0,1,0)
-    #     colorB=self.helper(costs,0,2,0)
-
-    #     return min(colorR,colorG,colorB)
     
 
-    # def helper(self,costs,i,color,mincost):
-    #     #base
-    #     if i==len(costs):
-    #         return mincost
+          # def helper(costs,i,color,mincost):
+          #   #base
+          #   if i==len(costs):
+          #       return mincost
+            
+    
+        #     if color==0:
+        #         return min(helper(costs,i+1,1,mincost+costs[i][0]),helper(costs,i+1,2,mincost+costs[i][0])) #min(next row blue,next row green)
+        #     elif color==1:
+        #         return min(helper(costs,i+1,0,mincost+costs[i][1]),helper(costs,i+1,2,mincost+costs[i][1])) #min(next row red,next row green)
+        #     else:
+        #         return min(helper(costs,i+1,0,mincost+costs[i][2]),helper(costs,i+1,1,mincost+costs[i][2])) #min(next row red,next row green)
+
         
+    #     colorR=helper(costs,0,0,0)
+    #     colorG=helper(costs,0,1,0)
+    #     colorB=helper(costs,0,2,0)
 
-    #     if color==0:
-    #         return min(self.helper(costs,i+1,1,mincost+costs[i][0]),self.helper(costs,i+1,2,mincost+costs[i][0])) #min(next row blue,next row green)
-    #     elif color==1:
-    #         return min(self.helper(costs,i+1,0,mincost+costs[i][1]),self.helper(costs,i+1,2,mincost+costs[i][1])) #min(next row red,next row green)
-    #     elif color==2:
-    #         return min(self.helper(costs,i+1,0,mincost+costs[i][2]),self.helper(costs,i+1,1,mincost+costs[i][2])) #min(next row red,next row green)
-
+    #     return min(colorR,colorG,colorB)
     #Method 2 - DP with 2D space
 
         # if len(costs)==0:
