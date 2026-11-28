@@ -54,8 +54,4 @@ class Solution:
                 else:
                     dp[j] = costs[i][j] + min(tempR, tempG)
 
-        print(dp)
-                
-                
-
         return min(dp[0], min(dp[1], dp[2]))
