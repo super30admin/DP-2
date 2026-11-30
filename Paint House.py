@@ -26,7 +26,7 @@ class Solution:
 
         if color == 0:
             result = min(self.helper(costs, i+1, 1) + costs[i][0],
-                         self.helper(costs, i+1, 1) + costs[i][0])
+                         self.helper(costs, i+1, 2) + costs[i][0])
 
         elif color == 1:
             result = min(self.helper(costs, i+1, 0) + costs[i][1],
